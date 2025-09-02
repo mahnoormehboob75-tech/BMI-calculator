@@ -1,0 +1,61 @@
+.container-sm{
+   
+        margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    border-radius: 20px;
+background-color: beige;
+padding: 20px;
+
+}
+.container button {
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 10px;
+  color: cornsilk;
+  background-color: blue;
+  margin: 20px;
+  padding: 10px;
+  width: 300px;   /* button ki width barh jaayegi */
+  margin-top: 10px; /* har group ke neeche gap */
+}
+#weight {
+    border-radius: 5px;
+  
+ 
+  margin: 0px;
+  padding: 10px;
+  width: 300px;   /* button ki width barh jaayegi */
+}
+#height {
+    border-radius: 5px;
+  
+  margin: 0px;
+  padding: 10px;
+  width: 300px;   /* button ki width barh jaayegi */
+}
+.input-group {
+  margin-bottom: 20px; /* har group ke neeche gap */
+}
+#result {
+  font-weight: bold;   /* bold text */
+  text-align: center;  /* center me text */
+  margin-top: 20px;    /* upar thoda gap */
+  font-size: 20px;     /* thoda bada font */
+  color: darkblue;     /* optional: color */
+}
+.container h1 {
+     font-weight: bold;   /* bold text */
+  text-align: center;  /* center me text */
+  margin-top: 20px;    /* upar thoda gap */
+  font-size: 20px;     /* thoda bada font */
+  color: black;     /* optional: color */
+
+}
+
